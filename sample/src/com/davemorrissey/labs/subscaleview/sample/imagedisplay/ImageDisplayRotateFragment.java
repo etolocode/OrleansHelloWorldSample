@@ -43,6 +43,12 @@ public class ImageDisplayRotateFragment extends Fragment {
                 ((ImageDisplayActivity)getActivity()).previous();
             }
         });
+        rootView.findViewById(id.next).setOnClickListener(new OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                ((ImageDisplayActivity)getActivity()).next();
+            }
+        });
         rootView.findViewById(id.rotate).setOnClickListener(new OnClickListener() {
             @Override
             public void onClick(View view) {
